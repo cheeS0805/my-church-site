@@ -1,0 +1,86 @@
+@import '../styles/utils/variables'; 
+
+.sermon-section {
+    background-color: $color-bg-features;
+    padding: 100px 0;
+    color: $color-info-features;
+
+    &__container {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    &__label {
+        font-size: 14px;
+        font-weight: $weight-bold;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: $color-info-features;
+        margin-bottom: 10px;
+        display: block;
+    }
+
+    &__grid {
+        display: flex;
+        align-items: center;
+        gap: 60px;
+    }
+
+    &__content {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    &__title {
+        font-weight: $weight-extrabold;
+        font-size: 62px;
+        line-height: 1.1;
+        margin: 0;
+    }
+
+    &__button {
+        display: inline-block;
+        padding: 15px 40px;
+        background-color: $color-accent;
+        color: $color-btn;
+        font-size: 14px;
+        text-decoration: none;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        transition: all 0.3s ease;
+        align-self: flex-start;
+
+        &:hover {
+            background-color: $color-dark-accent;
+            color: $color-white;
+        }
+    }
+
+    &__video {
+        flex: 1;
+
+        iframe {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border-radius: 8px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+    }
+}
+
+.elementor-widget-cmsmasters-video {
+    &__container {
+        width: 100%;
+    }
+
+    &__wrap {
+        width: 100%;
+    }
+
+    &__inner {
+        width: 100%;
+    }
+}
